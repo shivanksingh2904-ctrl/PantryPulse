@@ -4,6 +4,7 @@ import sys
 from datetime import date, timedelta
 from pathlib import Path
 
+
 # Make the bundled package importable no matter where Streamlit is launched from.
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
